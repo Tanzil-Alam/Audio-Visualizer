@@ -48,6 +48,7 @@ https://tanzil-alam.github.io/Audio-Visualizer/
 
 ## Image
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/880d3abf-94f8-4adc-8d31-9c9bf6396cd7" />
 
 
 ## Thank You
