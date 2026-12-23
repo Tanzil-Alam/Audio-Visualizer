@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Audio Visualizer</title>
+</head>
+<body>
+    <div class="controls">
+        <input type="file" id="file" accept="audio/*">
+        <audio id="audio" controls></audio>
+    </div>
+
+    <canvas id="canvas" width="800" height="300"></canvas>
+
+    <div class="options">
+        <button id="toggleMode" type="button">Mode: Bars</button>
+        <label>
+            Smoothing:
+            <input type="range" id="smooth" min="0" max="0.9" step="0.1" value="0.5">
+        </label>
+    </div>
+</body>
+</html>
