@@ -47,6 +47,7 @@ Getting `AudioContext` to initialize only once on play without throwing state is
 https://tanzil-alam.github.io/audio-visualizer/
 
 ## Image
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86b4f61f-1aab-4cde-8671-deb9375efd29" />
 
 
 ## Thank You
